@@ -1,0 +1,4 @@
+interface:
+  display_name: "萌娘百科 API"
+  short_description: "查询萌百条目、预览草稿、核对差异并按要求提交编辑"
+  default_prompt: "使用 $moegirl-api 读取指定萌娘百科条目并核对修订信息。"
